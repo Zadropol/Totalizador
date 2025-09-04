@@ -6,4 +6,8 @@ describe("Sumar", () => {
   });
 });
 
-
+describe("Sumar", () => {
+  it("deberia sumar dos numeros negativos", () => {
+    expect(sumar(-3, -2)).toEqual(-5);
+  });
+});
